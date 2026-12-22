@@ -1,6 +1,10 @@
 ---
 title: 2026 Reborn
 date: 2026-12-22 16:26:48
+categories: [再见江湖]
+permalink: /articels/2026/12/22/1797928008.html
+top_img: "https://tmx.fishpi.cn/blogimg/2026/1797928062369_scaled_1000180440.jpg"
+cover: "https://tmx.fishpi.cn/blogimg/2026/1797928062369_scaled_1000180440.jpg"
 ---
 ![scaled_1000180440.jpg](https://tmx.fishpi.cn/blogimg/2026/1797928062369_scaled_1000180440.jpg)
 <iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="//music.163.com/outchain/player?type=2&id=2068184723&auto=0&height=66"></iframe>
